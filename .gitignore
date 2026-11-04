@@ -1,0 +1,41 @@
+# Gradle
+.gradle/
+build/
+out/
+classes/
+*.class
+*.jar
+!gradle/wrapper/gradle-wrapper.jar
+*.war
+*.ear
+
+# IDE
+.idea/
+.vscode/
+*.iml
+*.iws
+*.ipr
+.classpath
+.project
+.settings/
+
+# OS
+.DS_Store
+Thumbs.db
+*.log
+
+# Minecraft
+run/
+.minecraft/
+
+# Other
+*.swp
+*.swo
+*~
+.backup
+
+# old prototype kept for reference, not part of the mod
+_prototype_backup/
+
+# IDEs and local tool settings
+.claude/

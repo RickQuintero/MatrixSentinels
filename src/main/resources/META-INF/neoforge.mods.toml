@@ -1,0 +1,41 @@
+modLoader   = "javafml"
+loaderVersion = "[4,)"
+license     = "MIT"
+
+[[mods]]
+    modId       = "matrixsentinels"
+    version     = "${file.jarVersion}"
+    displayName = "Matrix Sentinels"
+    description = '''
+The machines that guard the Real. Sentinels crawl on six tentacle legs while they patrol,
+then take off and hunt any player they see. They spawn in Desert of the Real's surface biomes
+when that mod is installed, and can always be summoned or spawned from an egg.
+'''
+
+[[dependencies.matrixsentinels]]
+    modId        = "neoforge"
+    type         = "required"
+    versionRange = "[21.1,)"
+    ordering     = "NONE"
+    side         = "BOTH"
+
+[[dependencies.matrixsentinels]]
+    modId        = "minecraft"
+    type         = "required"
+    versionRange = "[1.21.1,1.22)"
+    ordering     = "NONE"
+    side         = "BOTH"
+
+[[dependencies.matrixsentinels]]
+    modId        = "geckolib"
+    type         = "required"
+    versionRange = "[4.7,5)"
+    ordering     = "AFTER"
+    side         = "BOTH"
+
+[[dependencies.matrixsentinels]]
+    modId        = "desert_of_the_real"
+    type         = "optional"
+    versionRange = "[0.5,)"
+    ordering     = "NONE"
+    side         = "BOTH"

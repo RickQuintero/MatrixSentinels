@@ -1,0 +1,8 @@
+{
+  "values": [
+    { "id": "desert_of_the_real:wastelands", "required": false },
+    { "id": "desert_of_the_real:ash_wastes", "required": false },
+    { "id": "desert_of_the_real:pod_farms", "required": false },
+    { "id": "desert_of_the_real:machine_city", "required": false }
+  ]
+}
