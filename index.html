@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Matrix Sentinels: a Matrix mod for Minecraft</title>
+<meta name="description" content="The machines that guard the Real: Sentinels that crawl on tentacle legs, take off to hunt, and strike from above.">
+<link rel="canonical" href="https://matrixworkshop.dev/mods/sentinels/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=IBM+Plex+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #121513; --panel: #1b1f1c; --line: #2f3631; --text: #e6ebe7; --dust: #a6afa9;
+  --phosphor: #39ff7a; --teal: #0fa3a3; --warn: #e6c34a; --bad: #ff6a5a;
+  --display: "Chakra Petch", "Segoe UI", system-ui, sans-serif;
+  --body: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 400 17px/1.6 var(--body); }
+a { color: var(--phosphor); text-underline-offset: 3px; }
+:focus-visible { outline: 2px solid var(--phosphor); outline-offset: 3px; border-radius: 3px; }
+.wrap { max-width: 880px; margin: 0 auto; padding: 0 16px; }
+.top { border-bottom: 1px solid var(--line); }
+.top .wrap { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 56px; }
+.brand { font: 700 1.05rem var(--display); letter-spacing: 0.04em; color: var(--phosphor); text-decoration: none; }
+.top nav a { color: var(--dust); text-decoration: none; margin-left: 16px; font-size: 0.95rem; }
+.top nav a:hover { color: #fff; }
+.hero { padding: 44px 0 28px; }
+.phase { color: var(--teal); font: 600 0.95rem var(--display); margin: 0 0 6px; }
+h1 { font: 700 clamp(2rem, 6vw, 3.2rem)/1.05 var(--display); margin: 0 0 14px; color: #fff; }
+h2 { font: 600 1.45rem var(--display); color: #fff; margin: 0 0 14px; }
+.lede { font-size: 1.12rem; color: #cfd7d1; max-width: 60ch; margin: 0 0 18px; }
+.meta { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 22px; padding: 0; list-style: none; }
+.meta li { background: var(--panel); border: 1px solid var(--line); border-radius: 6px; padding: 3px 10px; font-size: 0.88rem; color: var(--dust); }
+.meta li strong { color: #fff; font-weight: 600; }
+.buttons { display: flex; flex-wrap: wrap; gap: 10px; }
+.btn { display: inline-block; padding: 10px 16px; border-radius: 6px; border: 1px solid var(--line); color: #fff; text-decoration: none; font: 600 0.95rem var(--display); background: var(--panel); }
+.btn:hover { border-color: var(--phosphor); }
+.btn.primary { background: var(--phosphor); border-color: var(--phosphor); color: #06200f; }
+.figure { margin: 8px 0 8px; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; background: #000; }
+.figure img { display: block; width: 100%; height: auto; }
+.figure.tile { height: 160px; background-size: 64px 64px; image-rendering: pixelated; }
+.figure.logo { background: var(--panel); padding: 28px; }
+.figure.logo img { max-width: 520px; margin: 0 auto; }
+section { padding: 30px 0; border-top: 1px solid var(--line); }
+p { margin: 0 0 12px; }
+ul.features, ul.issues, ul.plain { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+ul.features li, ul.issues li { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 12px 14px; }
+ul.features strong, ul.issues strong { color: #fff; }
+.chip { display: inline-block; font-size: 0.78rem; font-weight: 600; border-radius: 4px; padding: 1px 7px; margin-left: 8px; vertical-align: 2px; background: #233026; color: var(--phosphor); }
+.chip.progress, .chip.fix-ready { background: #33301c; color: var(--warn); }
+.chip.planned, .chip.open { background: #2a2a2a; color: var(--dust); }
+.chip.crash { background: #3a2220; color: var(--bad); }
+.note { color: var(--dust); margin: 4px 0 0; font-size: 0.95rem; }
+ul.plain li { color: var(--dust); }
+ul.plain li strong { color: #fff; }
+ul.changes { margin: 0; padding-left: 20px; color: #cfd7d1; }
+ul.changes li { margin-bottom: 6px; }
+footer { border-top: 1px solid var(--line); padding: 26px 0 40px; color: var(--dust); font-size: 0.92rem; }
+@media (max-width: 560px) { .top nav { display: none; } .hero { padding-top: 30px; } }
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="https://matrixworkshop.dev">MATRIX//WORKSHOP</a>
+  <nav><a href="https://matrixworkshop.dev/mods/">All mods</a><a href="https://matrixworkshop.dev/wiki/">Wiki</a><a href="https://github.com/RickQuintero/MatrixSentinels">GitHub</a></nav>
+</div></header>
+<main class="wrap">
+  <div class="hero">
+    <p class="phase">Phase 3: The Threat</p>
+    <h1>Matrix Sentinels</h1>
+    <p class="lede">The machines that guard the Real: Sentinels that crawl on tentacle legs, take off to hunt, and strike from above.</p>
+    <ul class="meta">
+      <li>Version <strong>0.4.0</strong></li>
+      <li><strong>In development</strong></li>
+      <li>Minecraft <strong>1.21.1</strong></li>
+      <li><strong>NeoForge</strong></li>
+      <li>License <strong>MIT</strong></li>
+    </ul>
+    <div class="buttons"><a class="btn primary" href="https://matrixworkshop.dev/mods/sentinels/">Full page on Matrix Workshop</a><a class="btn" href="https://github.com/RickQuintero/MatrixSentinels">Source on GitHub</a><a class="btn" href="https://www.youtube.com/@ricksongamesdevs">Devlogs on YouTube</a><a class="btn" href="https://ko-fi.com/s/a122f8f609">Support on Ko-fi</a></div>
+  </div>
+  <div class="figure"><img src="sentinel-render.webp" alt="Matrix Sentinels"></div>
+  <section><h2>About</h2><p>A Sentinel is an armoured machine head with a cluster of red eyes and ten segmented tentacles. Near the ground all ten are legs: each one finds solid footing and steps on its own, half of them at a time, over slopes, steps and drops. High in the air, every tentacle swims like a squid.</p><p>A lone Sentinel runs at you as fast as you can sprint, and flies faster when you take to the air. Three or more together become a swarm that roams the sky as a loose, churning flock, then surrounds its prey and takes turns diving in to strike.</p><p class="note">Make the world feel inhabited and dangerous.</p></section><section><h2>Features</h2><ul class="features"><li><strong>Sentinel Swarms</strong><span class="chip partial">partial</span><p class="note">Three or more Sentinels form a swarm: they roam together in the air, keep their distance, surround their prey and dive in two at a time.</p></li><li><strong>Patrol Systems</strong><span class="chip planned">Planned</span></li><li><strong>Hive Structures</strong><span class="chip planned">Planned</span></li><li><strong>Machine Drones</strong><span class="chip planned">Planned</span></li><li><strong>Tunnel Guardians</strong><span class="chip planned">Planned</span></li><li><strong>Machine AI</strong><span class="chip partial">partial</span><p class="note">Sentinels walk or fly depending on their height, run at sprint speed on foot, fly up to Elytra speed, and strike with their tentacles.</p></li></ul></section><section><h2>Requires</h2><ul class="plain"><li><strong>NeoForge</strong> 21.1 or newer</li><li><strong>Minecraft</strong> 1.21.1</li><li><strong>GeckoLib</strong> 4.7</li></ul></section><section><h2>Known issues</h2><ul class="issues"><li><strong>Legs only stand on floors</strong><span class="chip limitation">Limitation</span><span class="chip planned">Planned</span><p class="note">The legs find the ground below them. Walking on walls and ceilings is planned.</p></li><li><strong>Placeholder sounds and no drops</strong><span class="chip limitation">Limitation</span><span class="chip planned">Planned</span><p class="note">Sentinels use vanilla sounds for now and drop nothing when destroyed.</p></li></ul></section><section><h2>Latest changes: 0.4.0</h2><ul class="changes"><li>All ten tentacles now walk, and the body follows the terrain so every foot reaches the ground.</li><li>Slower and fairer: sprint speed on foot, up to Elytra speed (72 km/h) in the air.</li><li>Rebuilt swarms: they roam the area together, keep their distance, surround their prey and dive in two at a time.</li></ul><p class="note">Full changelog on <a href="https://matrixworkshop.dev/mods/sentinels/">Matrix Workshop</a>.</p></section>
+</main>
+<footer><div class="wrap">
+  Matrix Sentinels is open source under the MIT License. Made by Rick.
+  Part of <a href="https://matrixworkshop.dev">Matrix Workshop</a>.
+</div></footer>
+</body>
+</html>
